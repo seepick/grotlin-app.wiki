@@ -1,5 +1,3 @@
-# ToDos
-
 * !!! find a product name!!!
 * !! unify logging. logback vs log4j2? slf4j for android (for appengine its solved locally, how about prod env?)
 * ! use a custom (vnd) accept type (instead of application/version) to support versioning
