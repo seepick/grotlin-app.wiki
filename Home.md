@@ -7,7 +7,9 @@ Target platform is (FTM) android. JavaScript (web) is in plan, maybe there will 
 ## Version 0.1
 
 * basic multiplayer network game working
-* first release build built
+** NO initial region selection
+* only fake user working
+
 
 ## Version 0.2
 
@@ -15,6 +17,7 @@ Target platform is (FTM) android. JavaScript (web) is in plan, maybe there will 
 
 ## Version 0.x
 
+* build process for release builds
 * User Management (registration, locking/unlocking, password change, deletion)
 
 ## Version 1.0
@@ -30,6 +33,10 @@ URLs:
 * http://localhost:8888/_ah/admin
 * http://localhost:8888/version
 * http://swirl-engine.appspot.com/version
+
+## Release Guide
+
+* appengineUpdate
 
 
 # Tips, Hints and Notes
