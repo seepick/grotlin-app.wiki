@@ -32,6 +32,9 @@ Provide the two GET query parameters page and size, eg:
 * GET /users/profile ... currently logged in detail profile
 * POST /users/login ... returns the access token
 * POST /users/logout ... destroys the access token
+* POST /channel
+* POST /channel/push
+* GET /channel/connections (ADMIN)
 
 # Endpoints Info
 
