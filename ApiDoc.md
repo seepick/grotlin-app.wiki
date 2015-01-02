@@ -38,4 +38,12 @@ Provide the two GET query parameters page and size, eg:
 
 # Endpoints Info
 
-TODO
+## GET /version
+
+Some descriptive text.
+
+Sample output:
+
+    {
+        "version": "foobar"
+    }
