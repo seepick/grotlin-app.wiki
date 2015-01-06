@@ -16,7 +16,7 @@ version overview
 * roadmap
     * multiple internal versions
     * one big first release v1
-    * luxury features after v1
+    * luxury features afterwards with v2-x
 
 
 core features
