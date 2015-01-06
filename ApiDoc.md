@@ -42,6 +42,8 @@ Provide the two GET query parameters page and size, eg:
 
 Some descriptive text.
 
+Source: [version.kt](https://github.com/christophpickl/grotlin-app/blob/master/multi/src/main/kotlin/at/cpickl/grotlin/multi/resource/version.kt)
+
 Sample output:
 
     {
