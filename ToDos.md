@@ -7,7 +7,7 @@
 ## multi
 
 * bean validation (BUG)
-** java.lang.NoClassDefFoundError: Could not initialize class com.google.apphosting.runtime.security.shared.stub.javax.naming.InitialContext
+   * java.lang.NoClassDefFoundError: Could not initialize class com.google.apphosting.runtime.security.shared.stub.javax.naming.InitialContext
    at org.jboss.resteasy.plugins.validation.AbstractValidatorContextResolver.getValidatorFactory(AbstractValidatorContextResolver.java:50)
 * ! hacky hack gradle filter resources: build.dependsOn filterSwirlConfig
 * - invalidate access token after x hours

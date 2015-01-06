@@ -7,7 +7,7 @@ __FOCUS on WORKING SOFTWARE, rather than complex (process) documentation__
 ## Version 1.0.1
 
 * make a first draft apk available
-** versioning for android app
+    * versioning for android app
 * rewrite game activity (local vs network)
 * army distribution
 * game phases (attack, distribute, game over)
@@ -17,14 +17,14 @@ __FOCUS on WORKING SOFTWARE, rather than complex (process) documentation__
 * play a simple game with another person over the network
 * limitation: only __one__ map available
 * limitation: only two players
-** would need army distribution on startup (manual selection)
+    * would need army distribution on startup (manual selection)
 * limitation: only predefined users available
 * TECH - simple javascript client
 
 ## Version 1.0.3
 
 * create random game settings: choose map, define player count
-** define player count (non hardcoded 2) requires "start game mode"
+    * define player count (non hardcoded 2) requires "start game mode"
 * zoomable game view
 
 ## Version 1.0.x
@@ -44,13 +44,13 @@ __FOCUS on WORKING SOFTWARE, rather than complex (process) documentation__
 ## Version 1.1.0 (first public release)
 
 * community infrastructure setup
-** website
-** (public) forum
-** issue tracker (bugs, features)
-** analytics/tracker (webtrekk?)
+    * website
+    * (public) forum
+    * issue tracker (bugs, features)
+    * analytics/tracker (webtrekk?)
 * simple animations---
-** rolling dices
-** battle
+    * rolling dices
+    * battle
 
 ## Version 2.1.0 (second big milestone release)
 
@@ -88,6 +88,6 @@ __FOCUS on WORKING SOFTWARE, rather than complex (process) documentation__
 * growing units - armies not only as digits, use icons
 * isometric view
 * map editor
-** map editor a la c&c (mountains, rivers, trees, ...)
+    * map editor a la c&c (mountains, rivers, trees, ...)
 * different region properties, influences def/att (mountains, plain field, ...)
 

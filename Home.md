@@ -23,5 +23,5 @@ URLs:
 * app engine: https://cloud.google.com/appengine/docs/java/endpoints/getstarted/clients/android/connect_backend
 
 * kotlin references
-** forum: https://devnet.jetbrains.com/community/kotlin?view=discussions
-** issue tracker: https://youtrack.jetbrains.com/issues/KT
+    * forum: https://devnet.jetbrains.com/community/kotlin?view=discussions
+    * issue tracker: https://youtrack.jetbrains.com/issues/KT
